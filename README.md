@@ -1,6 +1,6 @@
 # TeamMind · 项目导航
 
-TeamMindHub 的桌面实现集中在 **[TEAMMINDCORE](https://github.com/ASUKAAAAA1204/TEAMMINDCORE)**。这里不维护第二份源码或安装包。
+**[TeamMindHub Desktop](https://github.com/ASUKAAAAA1204/TEAMMINDCORE)** 把文档解析、检索、分析与报告生成整合进桌面工作区。React 通过原生桥接直接调用 Python 服务。下面三个入口分别对应安装、架构和测试。
 
 | 需要什么 | 从哪里开始 |
 | --- | --- |
